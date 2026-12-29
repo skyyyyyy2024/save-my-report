@@ -7,13 +7,13 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](./LICENSE)
 [![Audit Dimensions](https://img.shields.io/badge/核查维度-10%20大项-brightgreen.svg)](./CHECKLIST.md)
 [![Checkpoints](https://img.shields.io/badge/踩坑清单-65%2B%20条-orange.svg)](./CHECKLIST.md)
-[![Format](https://img.shields.io/badge/适用格式-.docx%20%2F%20课程报告-informational.svg)](./CHECKLIST.md)
+[![De-AI Lexicon](https://img.shields.io/badge/去AI词库-17%20大类-purple.svg)](./DE_AI_LEXICON.md)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-ff69b4.svg)](https://github.com/skyyyyyy2024/save-my-report/pulls)
 
 *源于多门真实计算机专业课设（软件工程、数据库原理、综合课程设计）全流程返修与答辩实战。*  
 *专治“AI 味太重”“代码和文档打架”“排版炸裂”“答辩前夜还在改目录”等疑难杂症。*
 
-[📖 直接阅读完整自查清单](./CHECKLIST.md) · [⚡ 提交前 5 分钟极速扫雷](./CHECKLIST.md#附录-a提交前-5-分钟极速扫雷流程) · [🔍 扫雷正则词库](./CHECKLIST.md#附录-b一键扫雷关键词与正则表达式词库) · [🛠️ Word / OOXML 排障](./CHECKLIST.md#附录-cword--ooxml-常见顽疾速查)
+[📖 终审自查清单](./CHECKLIST.md) · [🚫 去 AI 味专项词库](./DE_AI_LEXICON.md) · [⚡ 5 分钟极速扫雷](./CHECKLIST.md#附录-a提交前-5-分钟极速扫雷流程) · [🔍 扫雷正则词库](./CHECKLIST.md#附录-b一键扫雷关键词与正则表达式词库) · [🛠️ Word / OOXML 排障](./CHECKLIST.md#附录-cword--ooxml-常见顽疾速查)
 
 </div>
 
@@ -49,6 +49,19 @@
 
 ---
 
+## 🚫 去 AI 味专项词库（[`DE_AI_LEXICON.md`](./DE_AI_LEXICON.md) · 4 大板块 · 17 类高频词句）
+
+觉得正文读起来还是“端着”“空泛”“像 AI 写的”？配套词库专门拆解了 **17 类高发 AI 写作病症**，附带反例与直白改写对照：
+
+| 板块 | 涵盖类别 | 直达链接 |
+| :--- | :--- | :---: |
+| **一、防御性及抽象化词汇** | 口径/边界/范围类、模糊限定词、免责与预先否定、反复强调限制条件、自我削弱类 | [查看](./DE_AI_LEXICON.md#一防御性及抽象化词汇清单) |
+| **二、防御性句式** | 预设反对意见、否定式对比（并非…而是…）、过度解释研究行为、机械让步、万能局限性声明 | [查看](./DE_AI_LEXICON.md#二防御性句式清单) |
+| **三、伴随出现的 AI 抽象词** | 抽象概念包装（叙事/闭环/抓手/锚点/底层逻辑）、空泛官腔动词（赋能/助力/彰显）、无量化程度词（显著/卓越） | [查看](./DE_AI_LEXICON.md#三与防御性写作伴随出现的-ai-抽象词汇) |
+| **四、AI 论文模板句** | 引言万能背景句、伪洞察与强行总结、空泛贡献与意义声明、机械段落衔接 | [查看](./DE_AI_LEXICON.md#四ai-容易使用的论文模板句) |
+
+---
+
 ## 🧰 附带 3 份即用型工具附录
 
 - **⚡ [附录 A：提交前 5 分钟极速扫雷流程](./CHECKLIST.md#附录-a提交前-5-分钟极速扫雷流程)**  
@@ -66,10 +79,10 @@
 打开 [`CHECKLIST.md`](./CHECKLIST.md)，按 **“先查硬伤 → 带病查全篇 → 逐张看图与目视排版”** 的节奏逐项勾选。
 
 ### 方式二：喂给 AI 助手当审阅标准（强烈推荐）
-把 [`CHECKLIST.md`](./CHECKLIST.md) 直接作为上下文发给你的 AI 助手（如 Antigravity / Claude / ChatGPT / Cursor），并附上一句提示词：
+把 [`CHECKLIST.md`](./CHECKLIST.md) 和 [`DE_AI_LEXICON.md`](./DE_AI_LEXICON.md) 直接作为上下文发给你的 AI 助手（如 Antigravity / Claude / ChatGPT / Cursor），并附上一句提示词：
 
 ```text
-请严格按照这份 CHECKLIST.md 的标准，逐句审查我的课程设计文档（并对照项目源码核查数据一致性），按“致命硬伤 / 逻辑与去AI化 / 排版与图表”分类列出所有问题和具体修改建议。
+请严格按照 CHECKLIST.md 和 DE_AI_LEXICON.md 的标准，逐句审查我的课程设计文档（并对照项目源码核查数据一致性），按“致命硬伤 / 去AI化与防御性表达 / 排版与图表”分类列出所有问题和具体修改建议。
 ```
 
 ---
@@ -78,10 +91,11 @@
 
 ```text
 save-my-report/
-├── README.md        # 仓库简介与快速导航
-├── CHECKLIST.md     # 完整版《课程设计与软件工程技术文档终审自查清单》
-├── LICENSE          # MIT 开源协议
-└── .gitignore       # 忽略临时文档与系统缓存文件
+├── README.md          # 仓库简介与快速导航
+├── CHECKLIST.md       # 完整版《课程设计与软件工程技术文档终审自查清单》（10 大维度 · 65+ 核查项）
+├── DE_AI_LEXICON.md   # 去 AI 味专项词库：防御性词汇、抽象包装与论文模板句清单（4 大板块 · 17 类）
+├── LICENSE            # MIT 开源协议
+└── .gitignore         # 忽略临时文档与系统缓存文件
 ```
 
 ---
