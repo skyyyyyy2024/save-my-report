@@ -5,15 +5,15 @@
 **救救我的课设报告：计算机课程设计与软件工程 Word 技术文档终审 & 去 AI 化自查清单**
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](./LICENSE)
-[![Audit Dimensions](https://img.shields.io/badge/核查维度-10%20大项-brightgreen.svg)](./CHECKLIST.md)
-[![Checkpoints](https://img.shields.io/badge/踩坑清单-65%2B%20条-orange.svg)](./CHECKLIST.md)
+[![Audit Dimensions](https://img.shields.io/badge/Word终审-10%20大维度-brightgreen.svg)](./CHECKLIST.md)
 [![De-AI Lexicon](https://img.shields.io/badge/去AI词库-17%20大类-purple.svg)](./DE_AI_LEXICON.md)
+[![PPT Checklist](https://img.shields.io/badge/PPT去AI味-6%20大维度%20%2B%20Prompt-orange.svg)](./PPT_CHECKLIST.md)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-ff69b4.svg)](https://github.com/skyyyyyy2024/save-my-report/pulls)
 
 *源于多门真实计算机专业课设（软件工程、数据库原理、综合课程设计）全流程返修与答辩实战。*  
-*专治“AI 味太重”“代码和文档打架”“排版炸裂”“答辩前夜还在改目录”等疑难杂症。*
+*专治“AI 味太重”“代码和文档打架”“排版炸裂”“答辩 PPT 像把 Word 贴了上去”等疑难杂症。*
 
-[📖 终审自查清单](./CHECKLIST.md) · [🚫 去 AI 味专项词库](./DE_AI_LEXICON.md) · [⚡ 5 分钟极速扫雷](./CHECKLIST.md#附录-a提交前-5-分钟极速扫雷流程) · [🔍 扫雷正则词库](./CHECKLIST.md#附录-b一键扫雷关键词与正则表达式词库) · [🛠️ Word / OOXML 排障](./CHECKLIST.md#附录-cword--ooxml-常见顽疾速查)
+[📖 Word 终审清单](./CHECKLIST.md) · [🚫 去 AI 味词库](./DE_AI_LEXICON.md) · [🎞️ 去 AI 味 PPT 清单](./PPT_CHECKLIST.md) · [⚡ 5 分钟极速扫雷](./CHECKLIST.md#附录-a提交前-5-分钟极速扫雷流程) · [🛠️ Word / OOXML 排障](./CHECKLIST.md#附录-cword--ooxml-常见顽疾速查)
 
 </div>
 
@@ -62,6 +62,16 @@
 
 ---
 
+## 🎞️ 去“AI 味”PPT 检查清单（[`PPT_CHECKLIST.md`](./PPT_CHECKLIST.md) · 6 大维度 + 2 套通用 Prompt）
+
+做答辩 PPT、课堂分享或汇报时，专治 **“开场讲官话、案例外行凑数、文字密密麻麻、缺真实配图”** 四大 AI 味痛点：
+
+- **六维自查清单**：开场破冰 → 案例真实性 → 信息密度与人嘴分离 → 一线真实配图 → 视觉节奏 → 渲染后终检
+- **课设答辩专项补充**：与 Word 报告数据 100% 对齐、16:9 实机截图规范、禁贴整屏源码、PDF/视频防翻车备份
+- **2 套可直接复制的提示词模板**：[生成前前置约束（模板 A）](./PPT_CHECKLIST.md#模板-a生成-ppt-前给-ai-的约束指令前置防翻车) + [生成后批判重构（模板 B）](./PPT_CHECKLIST.md#模板-b-ai-做完初版后逼它自我整改后置精修)
+
+---
+
 ## 🧰 附带 3 份即用型工具附录
 
 - **⚡ [附录 A：提交前 5 分钟极速扫雷流程](./CHECKLIST.md#附录-a提交前-5-分钟极速扫雷流程)**  
@@ -94,6 +104,7 @@ save-my-report/
 ├── README.md          # 仓库简介与快速导航
 ├── CHECKLIST.md       # 完整版《课程设计与软件工程技术文档终审自查清单》（10 大维度 · 65+ 核查项）
 ├── DE_AI_LEXICON.md   # 去 AI 味专项词库：防御性词汇、抽象包装与论文模板句清单（4 大板块 · 17 类）
+├── PPT_CHECKLIST.md   # 去“AI 味”PPT 制作与答辩终审清单（6 大维度 + 答辩专项 + 2 套通用 Prompt）
 ├── LICENSE            # MIT 开源协议
 └── .gitignore         # 忽略临时文档与系统缓存文件
 ```
